@@ -1,0 +1,139 @@
+/* Apply box-sizing to all elements */
+* {
+    box-sizing: border-box;
+}
+
+/* Main webpage */
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    color: #243247;
+    background: #f3f6fb;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #64748b;
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Status message */
+#status {
+    text-align: center;
+    color: #64748b;
+}
+
+/* KPI number cards */
+.kpis {
+    max-width: 1200px;
+    margin: 0 auto 16px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.kpi {
+    background: white;
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(20, 40, 70, 0.08);
+    text-align: center;
+}
+
+.kpi span {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.kpi strong {
+    font-size: 26px;
+    color: #2e86de;
+}
+
+/* Dashboard cards */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(20, 40, 70, 0.08);
+}
+
+.card h2 {
+    margin: 0 0 12px;
+    font-size: 18px;
+}
+
+/* Grid with 2 columns; ".wide" cards use both columns */
+.grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.wide {
+    grid-column: 1 / -1;
+}
+
+/* Filter bar */
+.filterbar {
+    max-width: 1200px;
+    margin: 0 auto 16px;
+    padding: 12px 20px;
+}
+
+.filterbar select {
+    margin-left: 8px;
+    padding: 4px 8px;
+}
+
+/* Radio buttons and small hints */
+.radios {
+    margin-bottom: 8px;
+}
+
+.radios label {
+    margin-right: 16px;
+    cursor: pointer;
+}
+
+.hint {
+    margin: -6px 0 8px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Chart areas (amCharts needs a fixed height) */
+.chart {
+    width: 100%;
+    height: 380px;
+}
+
+.chart.tall {
+    height: 460px;
+}
+
+/* Small screens: one column */
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kpis {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
